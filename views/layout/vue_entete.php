@@ -8,6 +8,7 @@
 </head>
 <body>
 <div class="bloc">
+    
     <header class="header">
         <img src="images/logo.jpg" alt="Intranet du Laboratoire Galaxy-Swiss Bourdin">
         <div class="titre">
